@@ -1,6 +1,6 @@
 # 词典索引
 
-`index.json` 是设备端「设置 → 阅读设置 → 词典 → 下载词典」读的列表。
+`index.json` 是设备端「设置 → 阅读 → 下载词典」读的列表。
 
 **Gitee 和 GitHub 各有一份，内容相同、地址不同**：目录里的 `url` 必须指向
 本平台自己的 Release 附件地址。设备选了哪个源，就只会去那个源的地址下载；
@@ -63,7 +63,7 @@ dict-<lang>.syn        同义词
 全部词典的词条都来自 **Wiktionary**（CC BY-SA / GFDL 授权），只是打包工具和释义语言不同：
 
 * **reader-dict**（21 种）：单语词典，释义就是本族语，带词源和同义词，文件格式为 StarDict + dictzip。授权见 <https://www.reader-dict.com/legal-mentions>，声明为 **CC BY-SA 4.0**。
-* **Vuizur/Wiktionary-Dictionaries**（11 种）：词条是本族语，释义是英语，同样带同义词。仓库声明授权与 Wiktionary 一致，即 **CC BY-SA 3.0 与 GFDL 双授权**（<https://github.com/Vuizur/Wiktionary-Dictionaries>）。
+* **Vuizur/Wiktionary-Dictionaries**（12 种）：词条是本族语，释义是英语，同样带同义词。仓库声明授权与 Wiktionary 一致，即 **CC BY-SA 3.0 与 GFDL 双授权**（<https://github.com/Vuizur/Wiktionary-Dictionaries>）。
 
 再分发时的义务：署名（上面两行即为署名）、指明授权、并把衍生作品按同一许可发布。
 
@@ -75,6 +75,7 @@ dict-<lang>.syn        同义词
 | 阿塞拜疆语词典 | 7721 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
 | 白俄罗斯语词典 | 3491 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
 | 保加利亚语词典 | 14564 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 波斯尼亚语词典（塞克罗地亚语维基） | 52373 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
 | 加泰罗尼亚语词典 | 49021 | reader.dict / Wiktionary | CC BY-SA 4.0 |
 | 捷克语词典 | 48532 | reader.dict / Wiktionary | CC BY-SA 4.0 |
 | 丹麦语词典 | 11697 | reader.dict / Wiktionary | CC BY-SA 4.0 |
@@ -106,12 +107,12 @@ dict-<lang>.syn        同义词
 
 ## 还没有的
 
-产品固件一共支持 36 种界面语言，上面 32 种有词典。剩下的三种情况分别是：
+产品固件一共支持 36 种界面语言，上面 33 种有词典。三种语言的情况分别是：
 
 | 语言 | 情况 |
 |---|---|
-| 波斯尼亚语（bs） | 波斯尼亚语维基词典本身几乎是空的（最新转储压缩后不到 100 KB），没有任何可再分发的现成 StarDict 词典 |
-| 瓦伦西亚语（ca-valencia） | Wikimedia 没有这个维基词典版本，没有词源可用 |
+| 波斯尼亚语（bs） | **有词典，但用的是塞克罗地亚语维基词典**：波斯尼亚语自己的维基词典几乎是空的（最新转储去掉命名空间后 0 个词条模板），没有可再分发的现成词典。塞克罗地亚语那份 52 373 条，常用词抽查全部命中 |
+| 瓦伦西亚语（ca-valencia） | Wikimedia 没有这个维基词典版本；用**加泰罗尼亚语**词典，里面收了大量瓦伦西亚语词形。设备端按主语言标签匹配，所以 `ca-valencia` 会命中 `ca` |
 | 猩猩语（ook） | 上游项目的玩笑语言，没有词典这个东西 |
 
 葡萄牙语的两种界面（`pt-BR` / `pt-PT`）用同一份词典，`lang` 标 `pt`，
@@ -120,11 +121,13 @@ dict-<lang>.syn        同义词
 ## 重新做一遍
 
 ```bash
-python3 scripts/fetch_sources.py        # 下载源包
-python3 scripts/build_dictionaries.py   # 转成设备格式，重排索引，算 sha256
-python3 scripts/verify_dictionaries.py  # 按固件的查词算法逐包仿真验证
-python3 scripts/publish_dictionaries.py # 上传两端、写目录、匿名回读校验
+python3 scripts/fetch_sources.py                  # 下载源包
+python3 scripts/build_dictionaries.py             # 转成设备格式，重排索引，算 sha256
+python3 scripts/verify_dictionaries.py            # 按固件的查词算法逐包仿真验证
+python3 scripts/publish_dictionaries.py           # 上传两端、写目录、匿名回读校验
+python3 scripts/verify_published_dictionaries.py  # 只读回：两端目录 + 每个包逐字节核对
 ```
 
 `verify_dictionaries.py` 复刻了固件的 `.idx` 解析、`.qidx` 采样、二分下降、
-线性扫描和 dictzip 随机读，逐个词条查回来比对，所以“包能用”不是靠眼睛看。
+线性扫描、序号定位和 dictzip 随机读，逐个词条查回来比对，所以“包能用”不是靠眼睛看。
+这是**仿真**：脚本按固件的算法重写了一遍，设备上的固件本身要在真机上跑过才算数。
