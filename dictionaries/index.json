@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-28T21:13:54Z",
+  "generated": "2026-11-28T22:31:56Z",
   "note": "Gitee 源与 GitHub 源各有一份目录，设备只会看到自己那一源的地址。",
   "items": [
     {
@@ -54,6 +54,19 @@
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/bg",
       "entries": 14564
+    },
+    {
+      "id": "wiktionary_bs",
+      "name": "波斯尼亚语词典（塞克罗地亚语维基）",
+      "lang": "bs",
+      "folder": "wk_bs",
+      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bs-v1.zip",
+      "size": 4738974,
+      "sha256": "2227ef34b860a4853bc7b09f5a6a6b43bbdee1c7f22538ceb5c1bcac25f8c6f7",
+      "license": "CC BY-SA 3.0 / GFDL",
+      "source": "Vuizur / Wiktionary",
+      "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Serbo-Croatian-English",
+      "entries": 52373
     },
     {
       "id": "wiktionary_ca",
