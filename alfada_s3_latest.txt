@@ -1,10 +1,12 @@
-v1.3
-https://github.com/Lzengliu/alfada-dist/releases/download/alfada_ota_v1.3/alfada_ota_v1.3.bin
-f3363964bc0444c466a83f9c3d5d049ec3cf1bb91f9fc0131a8deb943794820b
-6705664
-修复：阅读菜单返回时崩溃重启
-用设备 flash 里的崩溃转储定位到菜单返回路径上一处无守卫的载荷读取，改为不抛异常的读法，并让菜单被返回手势关闭时也带上载荷。
-新增：下载源切换（Gitee / GitHub）
-在线升级与词典下载共用一套源，每套源各带自己的信任锚与主机白名单，自动模式失败会换源重试一次。
-新增：词典下载与按语言自动选词典
-设置 → 阅读设置 → 词典 → 下载词典；装好后按书籍语言自动选用匹配的词典。
+v1.4
+https://github.com/Lzengliu/alfada-dist/releases/download/alfada_ota_v1.4/alfada_ota_v1.4.bin
+006730a2345cd45137badc02f7f2bb88b4b5ff0be73db6a2186d7380281b24ac
+6705296
+修复：词典目录在 Gitee 上取不到
+Gitee 的 raw 路径会 302 跳到 raw.giteeusercontent.com，而目录抓取把任何重定向都当成失败，于是 Gitee 源的词典一份也下载不了。现在目录改用直连 raw 地址，判定改成只看有没有跳到本源白名单之外的主机。
+
+修复：词典目录不会自动换源
+下载源选自动时，目录只去首选源取。现在首选源失败会换另一个源再试一次；指定了源的读者仍然只用自己选的那条路。
+
+新增：32 种语言的词典包已上传两端
+在「设置 → 阅读设置 → 词典 → 下载词典」里按语言下载，装在 TF 卡 /dictionaries/ 下，按书籍语言自动选用。词典不在固件里，不占设备空间。
