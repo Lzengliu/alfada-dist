@@ -2,18 +2,22 @@
 
 `index.json` 是设备端「设置 → 阅读设置 → 词典 → 下载词典」读的列表。
 
+**Gitee 和 GitHub 各有一份，内容相同、地址不同**：目录里的 `url` 必须指向
+本平台自己的 Release 附件地址。设备选了哪个源，就只会去那个源的地址下载；
+两边的目录不能互相引用。
+
 ```json
 {
   "version": 1,
   "items": [
     {
-      "id": "zh_cn_modern",
-      "name": "现代汉语词典",
-      "lang": "zh-CN",
-      "folder": "zh_cn_modern",
-      "size": 12582912,
-      "sha256": "…64 位十六进制…",
-      "url": "https://gitee.com/liui001/alfada-dist/releases/download/dict_zh_cn_modern/dict_zh_cn_modern.zip"
+      "id": "wiktionary_de",
+      "name": "德语词典",
+      "lang": "de",
+      "folder": "wk_de",
+      "url": "https://gitee.com/liui001/nightcat-epaper-ota/releases/download/alfada_dict_v1/alfada-dict-de-v1.zip",
+      "size": 18356961,
+      "sha256": "…64 位十六进制…"
     }
   ]
 }
@@ -23,26 +27,104 @@
 |---|---|
 | `id` | 唯一标识，发布后不改 |
 | `name` | 界面上显示的名字 |
-| `lang` | 语言标签，BCP-47 风格（`zh-CN`、`en`…）。设备端用它**按书籍语言自动选词典** |
+| `lang` | 语言标签（`de`、`zh`、`pt`…）。设备端用它**按书籍语言自动选词典** |
 | `folder` | 装到设备上的目录名（TF 卡 `/dictionaries/<folder>/`） |
 | `size` | 包字节数 |
-| `sha256` | 包的 sha256，**设备端会自己校验**，对不上就丢弃 |
+| `sha256` | 包的 sha256，**设备端会自己校验**，对不上就丢弃整包 |
 | `url` | 包下载地址，必须是本平台的 Release 附件地址 |
+
+`license` / `source` / `origin` / `entries` 是额外字段，设备端忽略，留给人看。
 
 ## 词典包的结构
 
-包解开后应该是这样（设备端按 StarDict 布局读）：
+包是**扁平**的 zip（设备端只接受不带路径的成员名），解开后是：
 
 ```
-<folder>/
-  <stem>.idx        必需，索引，未压缩
-  <stem>.dict       释义正文，或 <stem>.dict.dz（dictzip 压缩，更小）
-  <stem>.syn        可选，同义词
-  <stem>.ifo        可选，词典信息
+dict-<lang>.idx        必需，索引，**无文件头**
+dict-<lang>.dict.dz    释义正文（dictzip 压缩）
+dict-<lang>.ifo        词典信息，sametypesequence=h 表示释义是 HTML
+dict-<lang>.syn        同义词
 ```
 
 设备端会在词典旁自动生成 `.qidx` / `.sidx` 索引 sidecar，**不用我们打包**。
 
-## 装进去之前必须确认授权
+### 两个容易踩的坑
 
-词典条目的版权状况差异极大。**来源或授权没确认的词典不要传到这个仓库**：仓库是公开的，传上去就是公开分发。
+1. **`.idx` 必须没有文件头**。设备端从第 0 字节开始读
+   `词条 NUL + BE32 偏移 + BE32 长度`，标准 StarDict 的 16 字节头会让它
+   从头开始乱读。ECDICT、reader-dict、Vuizur 的包都是无头的。
+2. **`.idx` 必须按小写键排序**。设备端查词用的是逐字节小写比较
+   （`StringUtils::asciiCaseCmp`），按大小写敏感排的索引会让二分查找落错
+   位置。本仓库里的包已经重排过（重排只动 `.idx` 的条目顺序，`.dict` 内容
+   不变，因为每条自带绝对偏移）；`.syn` 里的序号同步重映射。
+
+## 词典包从哪来、授权是什么
+
+全部词典的词条都来自 **Wiktionary**（CC BY-SA / GFDL 授权），只是打包工具和释义语言不同：
+
+* **reader-dict**（21 种）：单语词典，释义就是本族语，带词源和同义词，文件格式为 StarDict + dictzip。授权见 <https://www.reader-dict.com/legal-mentions>，声明为 **CC BY-SA 4.0**。
+* **Vuizur/Wiktionary-Dictionaries**（11 种）：词条是本族语，释义是英语，同样带同义词。仓库声明授权与 Wiktionary 一致，即 **CC BY-SA 3.0 与 GFDL 双授权**（<https://github.com/Vuizur/Wiktionary-Dictionaries>）。
+
+再分发时的义务：署名（上面两行即为署名）、指明授权、并把衍生作品按同一许可发布。
+
+逐个词典：
+
+| 语言 | 词条数 | 来源 | 授权 |
+|---|---:|---|---|
+| 阿拉伯语词典 | 15428 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 阿塞拜疆语词典 | 7721 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 白俄罗斯语词典 | 3491 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 保加利亚语词典 | 14564 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 加泰罗尼亚语词典 | 49021 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 捷克语词典 | 48532 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 丹麦语词典 | 11697 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 德语词典 | 185495 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 英语词典 | 851519 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 西班牙语词典 | 111228 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 波斯语词典 | 9962 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 芬兰语词典 | 126824 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 法语词典 | 520205 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 希伯来语词典 | 9511 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 匈牙利语词典 | 33579 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 印尼语词典 | 12569 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 意大利语词典 | 74985 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 哈萨克语词典 | 8148 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 立陶宛语词典 | 30079 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 挪威语词典（书面挪威语） | 15581 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 荷兰语词典 | 198682 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 波兰语词典 | 117257 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 葡萄牙语词典 | 86999 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 罗马尼亚语词典 | 73522 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 俄语词典 | 390248 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 斯洛伐克语词典 | 5572 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 斯洛文尼亚语词典 | 4043 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 瑞典语词典 | 90794 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 土耳其语词典 | 164604 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 乌克兰语词典 | 38929 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 越南语词典 | 30996 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
+| 中文词典 | 76306 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+
+## 还没有的
+
+产品固件一共支持 36 种界面语言，上面 32 种有词典。剩下的三种情况分别是：
+
+| 语言 | 情况 |
+|---|---|
+| 波斯尼亚语（bs） | 波斯尼亚语维基词典本身几乎是空的（最新转储压缩后不到 100 KB），没有任何可再分发的现成 StarDict 词典 |
+| 瓦伦西亚语（ca-valencia） | Wikimedia 没有这个维基词典版本，没有词源可用 |
+| 猩猩语（ook） | 上游项目的玩笑语言，没有词典这个东西 |
+
+葡萄牙语的两种界面（`pt-BR` / `pt-PT`）用同一份词典，`lang` 标 `pt`，
+设备端按主语言标签匹配，两种都能命中。
+
+## 重新做一遍
+
+```bash
+python3 scripts/fetch_sources.py        # 下载源包
+python3 scripts/build_dictionaries.py   # 转成设备格式，重排索引，算 sha256
+python3 scripts/verify_dictionaries.py  # 按固件的查词算法逐包仿真验证
+python3 scripts/publish_dictionaries.py # 上传两端、写目录、匿名回读校验
+```
+
+`verify_dictionaries.py` 复刻了固件的 `.idx` 解析、`.qidx` 采样、二分下降、
+线性扫描和 dictzip 随机读，逐个词条查回来比对，所以“包能用”不是靠眼睛看。
