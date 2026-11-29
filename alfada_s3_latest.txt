@@ -1,7 +1,7 @@
 v1.8
 https://github.com/Lzengliu/alfada-dist/releases/download/alfada_ota_v1.8/alfada_ota_v1.8.bin
-46ff214e2ae047b753bcd98bd9284910fd588dba2a760dc4ee5db20a3e7d93d6
-6710912
+8f00ef741d380f77e64807f91b3a2565627ed0ae6dfb89020bed02053831fae9
+6710336
 查词改成字、词、句三级
 先拿整句问所有词典，再问词，最后问单字。以前降级在一本词典里，词词典先拿单字命中，把诗词词典里那一整句挡掉；现在每一级所有词典轮一遍才往下走。
 新增两本中文词典
