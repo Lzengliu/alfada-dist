@@ -60,12 +60,12 @@ dict-<lang>.syn        同义词
 
 ## 词典包从哪来、授权是什么
 
-全部词典的词条都来自 **Wiktionary**（CC BY-SA / GFDL 授权），只是打包工具和释义语言不同：
+再分发时的义务：署名（下面每一行即为署名）、指明授权、并把衍生作品按同一许可发布。
 
-* **reader-dict**（21 种）：单语词典，释义就是本族语，带词源和同义词，文件格式为 StarDict + dictzip。授权见 <https://www.reader-dict.com/legal-mentions>，声明为 **CC BY-SA 4.0**。
-* **Vuizur/Wiktionary-Dictionaries**（12 种）：词条是本族语，释义是英语，同样带同义词。仓库声明授权与 Wiktionary 一致，即 **CC BY-SA 3.0 与 GFDL 双授权**（<https://github.com/Vuizur/Wiktionary-Dictionaries>）。
-
-再分发时的义务：署名（上面两行即为署名）、指明授权、并把衍生作品按同一许可发布。
+* **reader.dict / Wiktionary**（20 种：丹麦语词典、乌克兰语词典、俄语词典、保加利亚语词典、加泰罗尼亚语词典、土耳其语词典、德语词典、意大利语词典、挪威语词典（书面挪威语）、捷克语词典、法语词典、波兰语词典、瑞典语词典、立陶宛语词典、罗马尼亚语词典、芬兰语词典、英语词典、荷兰语词典、葡萄牙语词典、西班牙语词典）：单语词典，释义就是本族语，带词源和同义词，文件格式为 StarDict + dictzip。授权见 <https://www.reader-dict.com/legal-mentions>。 授权：CC BY-SA 4.0。
+* **Vuizur / Wiktionary**（12 种：匈牙利语词典、印尼语词典、哈萨克语词典、希伯来语词典、斯洛伐克语词典、斯洛文尼亚语词典、波斯尼亚语词典（塞克罗地亚语维基）、波斯语词典、白俄罗斯语词典、越南语词典、阿塞拜疆语词典、阿拉伯语词典）：词条是本族语，释义是英语，同样带同义词。仓库声明授权与 Wiktionary 一致，即 **CC BY-SA 3.0 与 GFDL 双授权**（<https://github.com/Vuizur/Wiktionary-Dictionaries>）。 授权：CC BY-SA 3.0 / GFDL。
+* **chinese-xinhua / CC-CEDICT**（1 种：中文词典（字·词））：汉字 16,142 条、词语 264,434 条、成语 30,895 条、歇后语 14,032 条（<https://github.com/pwxcoo/chinese-xinhua>），加 CC-CEDICT 词条 125,485 条（<https://www.mdbg.net/chinese/export/cedict/>），每条带拼音、字义/词义/出处。**CC-CEDICT 部分是 CC BY-SA 4.0；chinese-xinhua 仓库没有 LICENSE 文件**，README 只写「从网上收集整理、无商业目的」，即许可未声明——公开可下载不等于允许再分发，商用前需要确认。 授权：CC BY-SA 4.0（CC-CEDICT 部分）; chinese-xinhua 未声明许可。
+* **chinese-poetry / chinese-poetry**（1 种：中文诗词注释）：唐诗、宋词、元曲、楚辞、四书五经、诗经、论语、蒙学，逐句可查，带读音、篇名、作者与原文；繁体原文同时用简体写法建了别名，简体读者查得到。繁简别名表来自 OpenCC（**Apache-2.0**）。 授权：MIT（chinese-poetry）; 繁简别名表 OpenCC Apache-2.0。
 
 逐个词典：
 
@@ -103,11 +103,12 @@ dict-<lang>.syn        同义词
 | 土耳其语词典 | 164604 | reader.dict / Wiktionary | CC BY-SA 4.0 |
 | 乌克兰语词典 | 38929 | reader.dict / Wiktionary | CC BY-SA 4.0 |
 | 越南语词典 | 30996 | Vuizur / Wiktionary | CC BY-SA 3.0 / GFDL |
-| 中文词典 | 76306 | reader.dict / Wiktionary | CC BY-SA 4.0 |
+| 中文词典（字·词） | 455811 | chinese-xinhua / CC-CEDICT | CC BY-SA 4.0（CC-CEDICT 部分）; chinese-xinhua 未声明许可 |
+| 中文诗词注释 | 1351210 | chinese-poetry / chinese-poetry | MIT（chinese-poetry）; 繁简别名表 OpenCC Apache-2.0 |
 
 ## 还没有的
 
-产品固件一共支持 36 种界面语言，上面 33 种有词典。三种语言的情况分别是：
+产品固件一共支持 36 种界面语言，上面 34 种有词典。三种语言的情况分别是：
 
 | 语言 | 情况 |
 |---|---|
