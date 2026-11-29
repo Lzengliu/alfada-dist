@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-28T22:32:52Z",
+  "generated": "2026-11-29T07:09:54Z",
   "note": "Gitee 源与 GitHub 源各有一份目录，设备只会看到自己那一源的地址。",
   "items": [
     {
@@ -420,17 +420,30 @@
       "entries": 30996
     },
     {
-      "id": "wiktionary_zh",
-      "name": "中文词典",
+      "id": "xinhua_zh",
+      "name": "中文词典（字·词）",
       "lang": "zh",
       "folder": "wk_zh",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zh-v1.zip",
-      "size": 4123471,
-      "sha256": "5e0b4607e83bf920a8b02a8d93ec24f7737bd55fad18574960ec62e906c07393",
-      "license": "CC BY-SA 4.0",
-      "source": "reader.dict / Wiktionary",
-      "origin": "https://www.reader-dict.com/en/download/zh",
-      "entries": 76306
+      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zh-v2.zip",
+      "size": 23078296,
+      "sha256": "12cd5205a29ddc1d67f5e3c632ca1bdcebcda8f9f25a127a4775aff83b7af335",
+      "license": "CC BY-SA 4.0（CC-CEDICT 部分）; chinese-xinhua 未声明许可",
+      "source": "chinese-xinhua / CC-CEDICT",
+      "origin": "https://github.com/pwxcoo/chinese-xinhua ; https://www.mdbg.net/chinese/export/cedict/",
+      "entries": 455811
+    },
+    {
+      "id": "zhpoem_zh",
+      "name": "中文诗词注释",
+      "lang": "zh",
+      "folder": "zk_zh",
+      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zhpoem-v1.zip",
+      "size": 66799506,
+      "sha256": "a99d9199c82444994fe59e83ead5ede5d185ffe2dd089bc49431639fb7ec5321",
+      "license": "MIT（chinese-poetry）; 繁简别名表 OpenCC Apache-2.0",
+      "source": "chinese-poetry / chinese-poetry",
+      "origin": "https://github.com/chinese-poetry/chinese-poetry",
+      "entries": 1351210
     }
   ]
 }
