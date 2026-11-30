@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-29T07:09:54Z",
+  "generated": "2026-11-30T00:03:29Z",
   "note": "Gitee 源与 GitHub 源各有一份目录，设备只会看到自己那一源的地址。",
   "items": [
     {
@@ -8,442 +8,1255 @@
       "name": "阿拉伯语词典",
       "lang": "ar",
       "folder": "wk_ar",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ar-v1.zip",
       "size": 3007321,
       "sha256": "ef91ba78e2bfbb3f9d13ad0c67709c3f3f0b95416680b44a11b0b1acda3ffb3d",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Arabic-English",
-      "entries": 15428
+      "entries": 15428,
+      "files": [
+        {
+          "name": "dict-ar.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ar-v1.zip__dict-ar.dict.dz__919314ff936b",
+          "size": 532519,
+          "sha256": "919314ff936bbfffa677f20fa4280a173c409e8671622522e5a2aa8fd29f5f48"
+        },
+        {
+          "name": "dict-ar.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ar-v1.zip__dict-ar.idx__432a801a90aa",
+          "size": 287667,
+          "sha256": "432a801a90aa7e5b9fb0b50d9b203b353775ba1bcc350fde7f9f4bcb7f269f72"
+        },
+        {
+          "name": "dict-ar.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ar-v1.zip__dict-ar.ifo__8a0438df707a",
+          "size": 424,
+          "sha256": "8a0438df707a2cdd989efec4a953711d99769cdfadc3d661db639d67630c0964"
+        },
+        {
+          "name": "dict-ar.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ar-v1.zip__dict-ar.syn__2fa470aacc14",
+          "size": 17832147,
+          "sha256": "2fa470aacc148110cc8b9b5157b308ef56f6731c2d8299825ebc14c3cc65536f"
+        }
+      ]
     },
     {
       "id": "wiktionary_az",
       "name": "阿塞拜疆语词典",
       "lang": "az",
       "folder": "wk_az",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-az-v1.zip",
       "size": 2131884,
       "sha256": "6624654e1081b69527965547ebe594bc42e10b0bf1555608ce839389d9388a9b",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Azerbaijani-English",
-      "entries": 7721
+      "entries": 7721,
+      "files": [
+        {
+          "name": "dict-az.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-az-v1.zip__dict-az.dict.dz__33adf687762b",
+          "size": 174651,
+          "sha256": "33adf687762b98e16c7892188cacb7c8e8fac252e9123c12d0471cdef03876f3"
+        },
+        {
+          "name": "dict-az.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-az-v1.zip__dict-az.idx__a21da0d51d09",
+          "size": 137040,
+          "sha256": "a21da0d51d09e49ebe48657ae44645da451de0fe462cb38a4a9fedcae160bb72"
+        },
+        {
+          "name": "dict-az.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-az-v1.zip__dict-az.ifo__2035c12a3cef",
+          "size": 425,
+          "sha256": "2035c12a3cef3f8bd04cd9420beb16a6ad722a1e3d671d246f35e63e6d586fb4"
+        },
+        {
+          "name": "dict-az.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-az-v1.zip__dict-az.syn__ae7c64ea097d",
+          "size": 15070411,
+          "sha256": "ae7c64ea097de9a090b051ac7e1f265f757813abf03484fbcbc409dcf2c0d102"
+        }
+      ]
     },
     {
       "id": "wiktionary_be",
       "name": "白俄罗斯语词典",
       "lang": "be",
       "folder": "wk_be",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-be-v1.zip",
       "size": 232512,
       "sha256": "cad1dc81ced987ed15b0afcc16fb61f444cde75d639b160d5a5c30539fa3432f",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Belarusian-English",
-      "entries": 3491
+      "entries": 3491,
+      "files": [
+        {
+          "name": "dict-be.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-be-v1.zip__dict-be.dict.dz__1f396ae278c6",
+          "size": 43801,
+          "sha256": "1f396ae278c605792adcda40ca188313446221f9b3ef7bff4255493ae28f12b7"
+        },
+        {
+          "name": "dict-be.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-be-v1.zip__dict-be.idx__f6d96b2d2eb7",
+          "size": 80561,
+          "sha256": "f6d96b2d2eb78ee2b1217959033ce3a78518261933cf325ee10880660d6e94d5"
+        },
+        {
+          "name": "dict-be.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-be-v1.zip__dict-be.ifo__fc768b41418b",
+          "size": 423,
+          "sha256": "fc768b41418b160f68f6ca066a7e7b32640c4d2dd7f9055805618687f865bf91"
+        },
+        {
+          "name": "dict-be.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-be-v1.zip__dict-be.syn__fa2e0755d57f",
+          "size": 876747,
+          "sha256": "fa2e0755d57f29e02436869dd13a8271eb90918eef3e5ac32b63f16fd625d5c2"
+        }
+      ]
     },
     {
       "id": "wiktionary_bg",
       "name": "保加利亚语词典",
       "lang": "bg",
       "folder": "wk_bg",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bg-v1.zip",
       "size": 2211445,
       "sha256": "ef872f02da9c990d769a59490e04b7342d46444ba64bfe687cd7d32749396c33",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/bg",
-      "entries": 14564
+      "entries": 14564,
+      "files": [
+        {
+          "name": "dict-bg.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bg-v1.zip__dict-bg.dict.dz__259a5ac9eb36",
+          "size": 1540681,
+          "sha256": "259a5ac9eb36e677a9e62272a64e6cfdff8bce8e5682dc7bce138df91b974c94"
+        },
+        {
+          "name": "dict-bg.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bg-v1.zip__dict-bg.idx__01109f87f8fa",
+          "size": 360385,
+          "sha256": "01109f87f8faf3adb2097a3b11535788df06d570955e564ed5f8faad70cdbe12"
+        },
+        {
+          "name": "dict-bg.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bg-v1.zip__dict-bg.ifo__3c2e213c6341",
+          "size": 394,
+          "sha256": "3c2e213c6341c1e3d1e2833cc9ff3ce0712d5a29ad836b032d8d6442128d9391"
+        },
+        {
+          "name": "dict-bg.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bg-v1.zip__dict-bg.syn__d5beef56e8bc",
+          "size": 4238940,
+          "sha256": "d5beef56e8bc62c24ea2de21845d6b5163d8f28b823e89101433267046b7570c"
+        }
+      ]
     },
     {
       "id": "wiktionary_bs",
       "name": "波斯尼亚语词典（塞克罗地亚语维基）",
       "lang": "bs",
       "folder": "wk_bs",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bs-v1.zip",
       "size": 4738974,
       "sha256": "2227ef34b860a4853bc7b09f5a6a6b43bbdee1c7f22538ceb5c1bcac25f8c6f7",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Serbo-Croatian-English",
-      "entries": 52373
+      "entries": 52373,
+      "files": [
+        {
+          "name": "dict-bs.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bs-v1.zip__dict-bs.dict.dz__2603bd11e245",
+          "size": 720631,
+          "sha256": "2603bd11e245b2c6e1c467731e3884fbd260f26734ec7107f0c15016c145b59a"
+        },
+        {
+          "name": "dict-bs.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bs-v1.zip__dict-bs.idx__edb6c330583a",
+          "size": 1087953,
+          "sha256": "edb6c330583afc6d1a487a6a66a663cd37acea83b12d6599103994b89edf0992"
+        },
+        {
+          "name": "dict-bs.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bs-v1.zip__dict-bs.ifo__dd9c629a335f",
+          "size": 537,
+          "sha256": "dd9c629a335ffe1da37c88107624206929acc2fe53cbc85f2b184668735291ea"
+        },
+        {
+          "name": "dict-bs.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-bs-v1.zip__dict-bs.syn__e43e9ccdba58",
+          "size": 20854544,
+          "sha256": "e43e9ccdba587bb6bc500423fb6bfeb07e4c5e8a04056079de3e4245802a5dcb"
+        }
+      ]
     },
     {
       "id": "wiktionary_ca",
       "name": "加泰罗尼亚语词典",
       "lang": "ca",
       "folder": "wk_ca",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ca-v1.zip",
       "size": 4361454,
       "sha256": "7e2a63d1cdb83fce17dc83f3a50d7c49f05ad1f9498720eb47890fda0bee6ec5",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/ca",
-      "entries": 49021
+      "entries": 49021,
+      "files": [
+        {
+          "name": "dict-ca.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ca-v1.zip__dict-ca.dict.dz__cbc6ac199772",
+          "size": 2872890,
+          "sha256": "cbc6ac19977275ea8271360910e41d39b29e959cd075c177e9050714eb14f60b"
+        },
+        {
+          "name": "dict-ca.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ca-v1.zip__dict-ca.idx__dfe3ad2359e8",
+          "size": 905736,
+          "sha256": "dfe3ad2359e83175dee3fb5dc683142dd4a68a76bb0fc2816d75102a157d44b3"
+        },
+        {
+          "name": "dict-ca.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ca-v1.zip__dict-ca.ifo__40fc45a4a5dc",
+          "size": 397,
+          "sha256": "40fc45a4a5dcb028bfeb02e674a37f58453aee1112f03f883943c95df5b8b7d8"
+        },
+        {
+          "name": "dict-ca.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ca-v1.zip__dict-ca.syn__418b37295589",
+          "size": 5770174,
+          "sha256": "418b37295589b76c348d86d69fc5c0425cbee2b7caf172570f80634fdc2fce87"
+        }
+      ]
     },
     {
       "id": "wiktionary_cs",
       "name": "捷克语词典",
       "lang": "cs",
       "folder": "wk_cs",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-cs-v1.zip",
       "size": 4121697,
       "sha256": "5c860c9dd671980026dcf58adba1034e20499ece7205f0740da14fe968f5cf55",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/cs",
-      "entries": 48532
+      "entries": 48532,
+      "files": [
+        {
+          "name": "dict-cs.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-cs-v1.zip__dict-cs.dict.dz__21bb34dbf09b",
+          "size": 2652283,
+          "sha256": "21bb34dbf09b47c9bc3eab4a0d819f8fa50d8c6ea03f77e2731e74c829ee1ef0"
+        },
+        {
+          "name": "dict-cs.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-cs-v1.zip__dict-cs.idx__45bb949b2719",
+          "size": 889125,
+          "sha256": "45bb949b27195f5e5fd1770c597888897b912d227b91267d552c2dd37f78b4fa"
+        },
+        {
+          "name": "dict-cs.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-cs-v1.zip__dict-cs.ifo__412009ebe1c5",
+          "size": 388,
+          "sha256": "412009ebe1c5ab9b7d7c73a10a68636c41eee138e1d0c08ec3a21d89870c88c1"
+        },
+        {
+          "name": "dict-cs.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-cs-v1.zip__dict-cs.syn__8d3d0687aaa8",
+          "size": 5118783,
+          "sha256": "8d3d0687aaa881512efdf7002ad9db0d4e81e4fde51d88788953a4cccc149344"
+        }
+      ]
     },
     {
       "id": "wiktionary_da",
       "name": "丹麦语词典",
       "lang": "da",
       "folder": "wk_da",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-da-v1.zip",
       "size": 675753,
       "sha256": "a87a23266c3ced55f9790bc001100a8894441498876ee290c29c9cbbf6c3daae",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/da",
-      "entries": 11697
+      "entries": 11697,
+      "files": [
+        {
+          "name": "dict-da.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-da-v1.zip__dict-da.dict.dz__91e0d8a0e7fd",
+          "size": 471244,
+          "sha256": "91e0d8a0e7fd64bf269e6a92b3d42771026c9916fc1f798989819e965abaf9ef"
+        },
+        {
+          "name": "dict-da.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-da-v1.zip__dict-da.idx__d2eb4a44a459",
+          "size": 204771,
+          "sha256": "d2eb4a44a459cb9df3c6e4242f2fcef6ab686bda1a19d31630ce2c80227dd2c4"
+        },
+        {
+          "name": "dict-da.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-da-v1.zip__dict-da.ifo__529f966bccae",
+          "size": 386,
+          "sha256": "529f966bccae30fda757ba5899579b14804f9d75832254cd1a6545cab57fce96"
+        },
+        {
+          "name": "dict-da.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-da-v1.zip__dict-da.syn__782dfcbc11b1",
+          "size": 376306,
+          "sha256": "782dfcbc11b16e94de409d915f5c064480a10b15d530a8dfed1d5686ff137d75"
+        }
+      ]
     },
     {
       "id": "wiktionary_de",
       "name": "德语词典",
       "lang": "de",
       "folder": "wk_de",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-de-v1.zip",
       "size": 18356961,
       "sha256": "2d28f6a80d2a2d129de5808f9841c5d641b59a6fcbaa612b92dfc150ad1ebadc",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/de",
-      "entries": 185495
+      "entries": 185495,
+      "files": [
+        {
+          "name": "dict-de.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-de-v1.zip__dict-de.dict.dz__19a1d1b193f3",
+          "size": 13581169,
+          "sha256": "19a1d1b193f3940592597c44793637ed4f2cfd945fb6f640ab5121813c8d4ca9"
+        },
+        {
+          "name": "dict-de.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-de-v1.zip__dict-de.idx__fc9e477d47c5",
+          "size": 3781568,
+          "sha256": "fc9e477d47c59ca68ebb33d9f46b36ddf986efd73fd922e8a6bb5672b9856a08"
+        },
+        {
+          "name": "dict-de.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-de-v1.zip__dict-de.ifo__51079735e85a",
+          "size": 389,
+          "sha256": "51079735e85a3b7c425e161d9a090aa8cf2353e010b2c9327c74930ed2e31829"
+        },
+        {
+          "name": "dict-de.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-de-v1.zip__dict-de.syn__eb0f4ccd3f3d",
+          "size": 14502549,
+          "sha256": "eb0f4ccd3f3def3fa2f79087d3fd9d14b344369c850abd4ab017c7fd150eacf6"
+        }
+      ]
     },
     {
       "id": "wiktionary_en",
       "name": "英语词典",
       "lang": "en",
       "folder": "wk_en",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-en-v1.zip",
       "size": 62585019,
       "sha256": "1fe13b74ca10e6d6dec0750d291b3ea697a91034b945856c8993a10d821d3016",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/en",
-      "entries": 851519
+      "entries": 851519,
+      "files": [
+        {
+          "name": "dict-en.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-en-v1.zip__dict-en.dict.dz__0cbce24e8a43",
+          "size": 51198328,
+          "sha256": "0cbce24e8a438d3882c4f152f14bea81cabd68adc0a7038b46b852bd786f8b92"
+        },
+        {
+          "name": "dict-en.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-en-v1.zip__dict-en.idx__3aae172e879c",
+          "size": 16563530,
+          "sha256": "3aae172e879cb1bb24f9db03f629f1a983f64041f41750dd64c729046de9002b"
+        },
+        {
+          "name": "dict-en.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-en-v1.zip__dict-en.ifo__c79c86c4c875",
+          "size": 390,
+          "sha256": "c79c86c4c875b1311de425e89c450b065fbf21f555da6e3698495339635f2a93"
+        },
+        {
+          "name": "dict-en.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-en-v1.zip__dict-en.syn__b4cb85605aff",
+          "size": 10149233,
+          "sha256": "b4cb85605aff887c457bc8896fc8f9e2dd541cd6fca50dbfaa2301a3667add2e"
+        }
+      ]
     },
     {
       "id": "wiktionary_es",
       "name": "西班牙语词典",
       "lang": "es",
       "folder": "wk_es",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-es-v1.zip",
       "size": 10839053,
       "sha256": "1e8a3e27ab13eb2703e6c5fd74ff55d30efad95511fd1e01d463ec8b8293f875",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/es",
-      "entries": 111228
+      "entries": 111228,
+      "files": [
+        {
+          "name": "dict-es.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-es-v1.zip__dict-es.dict.dz__1c6bf17d9272",
+          "size": 7884693,
+          "sha256": "1c6bf17d927247b968262be4daf2ce703bb31715b1e0cf6af5595cbf3b84b925"
+        },
+        {
+          "name": "dict-es.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-es-v1.zip__dict-es.idx__40a14e823aab",
+          "size": 2025674,
+          "sha256": "40a14e823aab9cf07bfb5b8c2f02a0ff19f2746a7739adb06514f2c034267c52"
+        },
+        {
+          "name": "dict-es.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-es-v1.zip__dict-es.ifo__9a430194e35d",
+          "size": 393,
+          "sha256": "9a430194e35d7ee4bfd7c2b872913c79782306e4c03e8bf3530efab375dfb9e2"
+        },
+        {
+          "name": "dict-es.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-es-v1.zip__dict-es.syn__eb12f888c25f",
+          "size": 12002985,
+          "sha256": "eb12f888c25fdd0cd8e26cd7a2bfa8c03e4f60190f1ed45fb6d5e73384c29e3d"
+        }
+      ]
     },
     {
       "id": "wiktionary_fa",
       "name": "波斯语词典",
       "lang": "fa",
       "folder": "wk_fa",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fa-v1.zip",
       "size": 805286,
       "sha256": "c5bb07f486d1dff3cdfb0226003b13da30e2285e7fa2a9d309954a7d17471460",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Persian-English",
-      "entries": 9962
+      "entries": 9962,
+      "files": [
+        {
+          "name": "dict-fa.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fa-v1.zip__dict-fa.dict.dz__3b03c73dc0c8",
+          "size": 182531,
+          "sha256": "3b03c73dc0c8148883a9e4c50a4255b28fa5a01536cca3240d6ae17ca7ff8eff"
+        },
+        {
+          "name": "dict-fa.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fa-v1.zip__dict-fa.idx__613d33892ed3",
+          "size": 202798,
+          "sha256": "613d33892ed3b4c896b3e70b755835502cd73961a63f219d79181e0159fba199"
+        },
+        {
+          "name": "dict-fa.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fa-v1.zip__dict-fa.ifo__9f77f443c8ee",
+          "size": 419,
+          "sha256": "9f77f443c8ee4452699403f05e1a38f4d26fb2f8d5c106183ccaf75473b21f40"
+        },
+        {
+          "name": "dict-fa.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fa-v1.zip__dict-fa.syn__8bb65099b806",
+          "size": 3248195,
+          "sha256": "8bb65099b806a70b2e32e19ea61b05ebbc5f32c0f26540786785e6a23db106f9"
+        }
+      ]
     },
     {
       "id": "wiktionary_fi",
       "name": "芬兰语词典",
       "lang": "fi",
       "folder": "wk_fi",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fi-v1.zip",
       "size": 9510296,
       "sha256": "a4813d57e514e8bc38090f99f06ee27c37761b881e8857fa0f9f58753a1a41b4",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/fi",
-      "entries": 126824
+      "entries": 126824,
+      "files": [
+        {
+          "name": "dict-fi.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fi-v1.zip__dict-fi.dict.dz__8da83f297381",
+          "size": 5693551,
+          "sha256": "8da83f29738155087f2f5dce0aa50fd1155003bb17e16f0dbfdcc8e680358815"
+        },
+        {
+          "name": "dict-fi.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fi-v1.zip__dict-fi.idx__80167a671c49",
+          "size": 2516188,
+          "sha256": "80167a671c49e3f54a3755d415b232bed1a3ecb2b006c95eb3ce3d42c0ab6f7a"
+        },
+        {
+          "name": "dict-fi.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fi-v1.zip__dict-fi.ifo__fd416db9eb3b",
+          "size": 393,
+          "sha256": "fd416db9eb3bad5486435ff45a3af4c80c9961568f4fc342dd553a10fbe56dae"
+        },
+        {
+          "name": "dict-fi.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fi-v1.zip__dict-fi.syn__35edbf2a4543",
+          "size": 18075265,
+          "sha256": "35edbf2a4543368eb59ea326d90e5ec8c457803a8b8b1f704be3582211311894"
+        }
+      ]
     },
     {
       "id": "wiktionary_fr",
       "name": "法语词典",
       "lang": "fr",
       "folder": "wk_fr",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fr-v1.zip",
       "size": 40601284,
       "sha256": "2ff65dc82fadccda58e2d94627b1602de050e78e92b518656685683a9cca78da",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/fr",
-      "entries": 520205
+      "entries": 520205,
+      "files": [
+        {
+          "name": "dict-fr.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fr-v1.zip__dict-fr.dict.dz__6f8768965880",
+          "size": 30552163,
+          "sha256": "6f8768965880f11c63195deb8524d68690366f5a0354be96219b22f367555d0d"
+        },
+        {
+          "name": "dict-fr.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fr-v1.zip__dict-fr.idx__ec2d2966d4a1",
+          "size": 10729327,
+          "sha256": "ec2d2966d4a1a2b956c03696121c4009f9bc467b5dd829d6f9ff96c7289b8e46"
+        },
+        {
+          "name": "dict-fr.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fr-v1.zip__dict-fr.ifo__8c95dcfb8c25",
+          "size": 391,
+          "sha256": "8c95dcfb8c25edadcddca7db47be33d919fb9723657ba6cb8391f7742e45915d"
+        },
+        {
+          "name": "dict-fr.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-fr-v1.zip__dict-fr.syn__8edf6d42e677",
+          "size": 27873049,
+          "sha256": "8edf6d42e6770a45ddbeff804c94e05228bfa1e304e14a5ebd98d13522dcd88d"
+        }
+      ]
     },
     {
       "id": "wiktionary_he",
       "name": "希伯来语词典",
       "lang": "he",
       "folder": "wk_he",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-he-v1.zip",
       "size": 670603,
       "sha256": "0722ef0ebc801e4720338e4c5eeb310f407d48b73a285d7ef794aefcb50d10cb",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Hebrew-English",
-      "entries": 9511
+      "entries": 9511,
+      "files": [
+        {
+          "name": "dict-he.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-he-v1.zip__dict-he.dict.dz__ba73902c4bff",
+          "size": 236432,
+          "sha256": "ba73902c4bff72e422e62fbfbc9da3224aad800797e8763f30c663d413aa1338"
+        },
+        {
+          "name": "dict-he.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-he-v1.zip__dict-he.idx__f7546f4120d3",
+          "size": 183733,
+          "sha256": "f7546f4120d367ec56d3d85cd09c87bb139803780403960f55d1a94dcda970a0"
+        },
+        {
+          "name": "dict-he.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-he-v1.zip__dict-he.ifo__edc77f11c103",
+          "size": 421,
+          "sha256": "edc77f11c10302f8a1b91bcfb9d56fb65eee5a1a07e2b963429586928a9ec6fa"
+        },
+        {
+          "name": "dict-he.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-he-v1.zip__dict-he.syn__675300fc07f9",
+          "size": 1570664,
+          "sha256": "675300fc07f9750cbf61de48f40a464b0253305b3d1b2af3a23016da514b05c4"
+        }
+      ]
     },
     {
       "id": "wiktionary_hu",
       "name": "匈牙利语词典",
       "lang": "hu",
       "folder": "wk_hu",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-hu-v1.zip",
       "size": 5273217,
       "sha256": "e7d5dac7acbd4ced843e8eccbec55139fcdbd4a956b4994ff58991c266c89efb",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Hungarian-English",
-      "entries": 33579
+      "entries": 33579,
+      "files": [
+        {
+          "name": "dict-hu.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-hu-v1.zip__dict-hu.dict.dz__c4059967f0c0",
+          "size": 794555,
+          "sha256": "c4059967f0c0e901e31ffe55b28f6c4720c6365f09697a1694b7e2e2cada13d7"
+        },
+        {
+          "name": "dict-hu.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-hu-v1.zip__dict-hu.idx__44230161f24e",
+          "size": 626777,
+          "sha256": "44230161f24e2ebf69702f19af1a9284dacd4d3a840a32e03957e30babcb0863"
+        },
+        {
+          "name": "dict-hu.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-hu-v1.zip__dict-hu.ifo__34b2fa69b4fd",
+          "size": 425,
+          "sha256": "34b2fa69b4fd3cd8daa30d079064348c4dad7a8ff9c58db89c4d706407ea5d5f"
+        },
+        {
+          "name": "dict-hu.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-hu-v1.zip__dict-hu.syn__eb84e9714e10",
+          "size": 28120065,
+          "sha256": "eb84e9714e1098b2b0c7521c9191de88ef409ca6fae73d10ea0451512814ce0e"
+        }
+      ]
     },
     {
       "id": "wiktionary_id",
       "name": "印尼语词典",
       "lang": "id",
       "folder": "wk_id",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-id-v1.zip",
       "size": 637590,
       "sha256": "891341b049c7ee3bcbe781636bd45503ac9d651ac629f61f047c1c2caf0e7ee8",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Indonesian-English",
-      "entries": 12569
+      "entries": 12569,
+      "files": [
+        {
+          "name": "dict-id.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-id-v1.zip__dict-id.dict.dz__636a2062f937",
+          "size": 405618,
+          "sha256": "636a2062f93778e4c969b67e408bea121ae28085c3b47ca62252b1b5ef354e16"
+        },
+        {
+          "name": "dict-id.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-id-v1.zip__dict-id.idx__53a46ff2b780",
+          "size": 208942,
+          "sha256": "53a46ff2b780be64745e2edd6a126df3d0e828051526589f932853f753e66c8e"
+        },
+        {
+          "name": "dict-id.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-id-v1.zip__dict-id.ifo__15c5e7a5ec56",
+          "size": 420,
+          "sha256": "15c5e7a5ec56dcd100fa066a5d980ae64a7c21696ade6806e7bc4acc1dfa365a"
+        },
+        {
+          "name": "dict-id.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-id-v1.zip__dict-id.syn__fb9d72617ae2",
+          "size": 465471,
+          "sha256": "fb9d72617ae22267597bc795667d04d606c3e1c1cd4c8c7ba55a69f9ac8c0bfd"
+        }
+      ]
     },
     {
       "id": "wiktionary_it",
       "name": "意大利语词典",
       "lang": "it",
       "folder": "wk_it",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-it-v1.zip",
       "size": 7584887,
       "sha256": "0a72d111b4f1099cfff2fe8f180edc78de2ab83791e628bcd7b3ba328f1e3f9a",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/it",
-      "entries": 74985
+      "entries": 74985,
+      "files": [
+        {
+          "name": "dict-it.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-it-v1.zip__dict-it.dict.dz__9f559f791cd2",
+          "size": 6174699,
+          "sha256": "9f559f791cd2512342fbd46915cedde1fcd54c2ff38f9e9e44590964bebbda07"
+        },
+        {
+          "name": "dict-it.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-it-v1.zip__dict-it.idx__f0567c9f2726",
+          "size": 1415530,
+          "sha256": "f0567c9f2726b27d2c33608d6fd02fa88e52e8c1f1c93ed9649ed6f6d565ed9f"
+        },
+        {
+          "name": "dict-it.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-it-v1.zip__dict-it.ifo__4c49f6b780fb",
+          "size": 392,
+          "sha256": "4c49f6b780fb6d21e7d24352c823762c6c22cd095af9fb34680fbfe9ab8a805e"
+        },
+        {
+          "name": "dict-it.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-it-v1.zip__dict-it.syn__2fca190b4b88",
+          "size": 4204943,
+          "sha256": "2fca190b4b88ed780f650965a692ed71cd7550f5b35e470e30d45bd1d550fffc"
+        }
+      ]
     },
     {
       "id": "wiktionary_kk",
       "name": "哈萨克语词典",
       "lang": "kk",
       "folder": "wk_kk",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-kk-v1.zip",
       "size": 389682,
       "sha256": "ce60254992844e2f84172fa1c5dcec9afed54663e6079950b5238759f453b0c5",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Kazakh-English",
-      "entries": 8148
+      "entries": 8148,
+      "files": [
+        {
+          "name": "dict-kk.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-kk-v1.zip__dict-kk.dict.dz__0ab0f257dcd1",
+          "size": 99278,
+          "sha256": "0ab0f257dcd12c00a5bc4855c441c84042b2609f994d2abc3420c7f7a2034729"
+        },
+        {
+          "name": "dict-kk.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-kk-v1.zip__dict-kk.idx__8a923537da29",
+          "size": 194006,
+          "sha256": "8a923537da29e37685777f14b3454ed7804f9fc29aa980cfd9db6453ca3c3320"
+        },
+        {
+          "name": "dict-kk.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-kk-v1.zip__dict-kk.ifo__342ff39c0da1",
+          "size": 421,
+          "sha256": "342ff39c0da19044221bd8fa91b4f3f5ceffb4ca86070e4bdb04b6bff85441e4"
+        },
+        {
+          "name": "dict-kk.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-kk-v1.zip__dict-kk.syn__9581684ae8e5",
+          "size": 1428091,
+          "sha256": "9581684ae8e5a4f825fa96031019b0e7150b090b6b9a915bd47cfa28ef5c4835"
+        }
+      ]
     },
     {
       "id": "wiktionary_lt",
       "name": "立陶宛语词典",
       "lang": "lt",
       "folder": "wk_lt",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-lt-v1.zip",
       "size": 2525317,
       "sha256": "de1e9302860c0cdd92593cf19285e35d269b27fde47d7f93e1bf929958a3789b",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/lt",
-      "entries": 30079
+      "entries": 30079,
+      "files": [
+        {
+          "name": "dict-lt.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-lt-v1.zip__dict-lt.dict.dz__974db5da0a88",
+          "size": 638376,
+          "sha256": "974db5da0a88ff226e7f4a0ca3254fc289715baedc4fb6c8bad5ef74f2faf6e5"
+        },
+        {
+          "name": "dict-lt.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-lt-v1.zip__dict-lt.idx__0590cbb457a3",
+          "size": 648146,
+          "sha256": "0590cbb457a38be1efa48adfbed68755a3b982b63a8519af92d388074ffac413"
+        },
+        {
+          "name": "dict-lt.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-lt-v1.zip__dict-lt.ifo__aceff09d9228",
+          "size": 391,
+          "sha256": "aceff09d9228a7c9641e491189caf01cb678f8aa7724676ef6d18c82b27fa966"
+        },
+        {
+          "name": "dict-lt.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-lt-v1.zip__dict-lt.syn__3ec2b18f907d",
+          "size": 12552333,
+          "sha256": "3ec2b18f907ded22f34cca27d29790de76fffa73fa4cc2b5851ed641e5366a89"
+        }
+      ]
     },
     {
       "id": "wiktionary_nb",
       "name": "挪威语词典（书面挪威语）",
       "lang": "nb",
       "folder": "wk_nb",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nb-v1.zip",
       "size": 1072347,
       "sha256": "63aea0e337220bd320a66636488db8b81d7b8dd219ba93abe88c76a4ef424656",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/no",
-      "entries": 15581
+      "entries": 15581,
+      "files": [
+        {
+          "name": "dict-nb.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nb-v1.zip__dict-nb.dict.dz__4701ce03df9c",
+          "size": 765518,
+          "sha256": "4701ce03df9c66fa0b04ebed8acc7218ad34e3d09eed8e36944b7420a929b681"
+        },
+        {
+          "name": "dict-nb.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nb-v1.zip__dict-nb.idx__1d50ead27b85",
+          "size": 267836,
+          "sha256": "1d50ead27b85f5dada3643a3a3002449e68f81b9cd65e3ed55ae357dc040251f"
+        },
+        {
+          "name": "dict-nb.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nb-v1.zip__dict-nb.ifo__4889b958c224",
+          "size": 407,
+          "sha256": "4889b958c224906e9ee8aedc3f58372294271e21a666c16556223d04e878b0d7"
+        },
+        {
+          "name": "dict-nb.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nb-v1.zip__dict-nb.syn__b10f1f04a83f",
+          "size": 698652,
+          "sha256": "b10f1f04a83f9aaa71613096b0aed4840ea53bf75ab56b25d1d5b136d3757018"
+        }
+      ]
     },
     {
       "id": "wiktionary_nl",
       "name": "荷兰语词典",
       "lang": "nl",
       "folder": "wk_nl",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nl-v1.zip",
       "size": 17748351,
       "sha256": "266fa4320caa2cb2c9a93f5d62db494a13330fe4ad0f1552d51fc8212f118926",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/nl",
-      "entries": 198682
+      "entries": 198682,
+      "files": [
+        {
+          "name": "dict-nl.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nl-v1.zip__dict-nl.dict.dz__2d45f5e9e7cb",
+          "size": 13706895,
+          "sha256": "2d45f5e9e7cbfe3a9c2857530a03555824a2e6a4fd57e0e0c7195e42f0935bfb"
+        },
+        {
+          "name": "dict-nl.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nl-v1.zip__dict-nl.idx__8397933fe7c1",
+          "size": 4137114,
+          "sha256": "8397933fe7c1db1be140b7e8fb7b7a5d9ebf7c31c91f52b2fd1a91ef275ea71a"
+        },
+        {
+          "name": "dict-nl.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nl-v1.zip__dict-nl.ifo__4264384cb07f",
+          "size": 390,
+          "sha256": "4264384cb07f99f06ba7dba0af1cbb47a34457e991d50417cc93b66f8eb0f3be"
+        },
+        {
+          "name": "dict-nl.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-nl-v1.zip__dict-nl.syn__c90e14f92248",
+          "size": 8903002,
+          "sha256": "c90e14f9224814034701231c04ac53fcccf87ab7e7a4aa3778b74580e2ba3a12"
+        }
+      ]
     },
     {
       "id": "wiktionary_pl",
       "name": "波兰语词典",
       "lang": "pl",
       "folder": "wk_pl",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pl-v1.zip",
       "size": 9771151,
       "sha256": "6ea14b0c7cb16ee5748f74e24306c06be2bc739cd621c2e78da897a480ebba6e",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/pl",
-      "entries": 117257
+      "entries": 117257,
+      "files": [
+        {
+          "name": "dict-pl.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pl-v1.zip__dict-pl.dict.dz__9e76ea6231c9",
+          "size": 6185795,
+          "sha256": "9e76ea6231c9490968b77dc5c3a2faa38b362752b5be08b37c7eb46439ee0264"
+        },
+        {
+          "name": "dict-pl.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pl-v1.zip__dict-pl.idx__93b580261ba9",
+          "size": 2288423,
+          "sha256": "93b580261ba9507f2be645473be1d14217df0983e1517ec779be437319ae7948"
+        },
+        {
+          "name": "dict-pl.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pl-v1.zip__dict-pl.ifo__c8be0a86a414",
+          "size": 390,
+          "sha256": "c8be0a86a41426b8084ba54c8e32dded757e9a646dfea1c18496391a36e6281c"
+        },
+        {
+          "name": "dict-pl.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pl-v1.zip__dict-pl.syn__86fa96a19289",
+          "size": 12732765,
+          "sha256": "86fa96a192890be3162134e41eca547e1e38000a52638d448ecebfb9e5e7d049"
+        }
+      ]
     },
     {
       "id": "wiktionary_pt",
       "name": "葡萄牙语词典",
       "lang": "pt",
       "folder": "wk_pt",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pt-v1.zip",
       "size": 7043254,
       "sha256": "ba145d8274a2fcd0b7ccb65d1ebec6fcb544c82da03582d470aaf20f25752cb1",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/pt",
-      "entries": 86999
+      "entries": 86999,
+      "files": [
+        {
+          "name": "dict-pt.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pt-v1.zip__dict-pt.dict.dz__e7e7dec45a56",
+          "size": 4978000,
+          "sha256": "e7e7dec45a56c500bb5b3acc307e60f2159981cb4483bba79a7a48dfe120747b"
+        },
+        {
+          "name": "dict-pt.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pt-v1.zip__dict-pt.idx__57a7ae5c4a52",
+          "size": 1632493,
+          "sha256": "57a7ae5c4a52f9d2ab4c539ba447a7418f2fb91d3b4d721d9f7a68fc0bf40825"
+        },
+        {
+          "name": "dict-pt.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pt-v1.zip__dict-pt.ifo__09ac1389ff39",
+          "size": 392,
+          "sha256": "09ac1389ff39dc2dde4e08bcd6da413dd84dd01d22b91a09d33ebdbb13e80798"
+        },
+        {
+          "name": "dict-pt.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-pt-v1.zip__dict-pt.syn__a4450c06d917",
+          "size": 7011714,
+          "sha256": "a4450c06d917441a1e2251514dc9cfc9e347b90125b6bebb03516d470a7dcc76"
+        }
+      ]
     },
     {
       "id": "wiktionary_ro",
       "name": "罗马尼亚语词典",
       "lang": "ro",
       "folder": "wk_ro",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ro-v1.zip",
       "size": 6872211,
       "sha256": "9e628fd0d1af3030d8dff1c343288aa3d0873ecb302a53204c2f7b9754e72306",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/ro",
-      "entries": 73522
+      "entries": 73522,
+      "files": [
+        {
+          "name": "dict-ro.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ro-v1.zip__dict-ro.dict.dz__b951a04eb080",
+          "size": 5150239,
+          "sha256": "b951a04eb080f01b2958c74f29d92a09c1c84dab4babf88d4b81fb5404bbda5c"
+        },
+        {
+          "name": "dict-ro.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ro-v1.zip__dict-ro.idx__46948914de66",
+          "size": 1364642,
+          "sha256": "46948914de667459cc57863a48dfbec4c278018ff99b163495092b097adc9a0a"
+        },
+        {
+          "name": "dict-ro.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ro-v1.zip__dict-ro.ifo__8bb732489190",
+          "size": 395,
+          "sha256": "8bb732489190e261cd03dedd28877f55647d013bda4ff90d94a311d12d9cfa68"
+        },
+        {
+          "name": "dict-ro.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ro-v1.zip__dict-ro.syn__6f187e2c9b13",
+          "size": 5052993,
+          "sha256": "6f187e2c9b13b179a8414f28484849153f260f3c568b1b66475b53fb22f44b9e"
+        }
+      ]
     },
     {
       "id": "wiktionary_ru",
       "name": "俄语词典",
       "lang": "ru",
       "folder": "wk_ru",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ru-v1.zip",
       "size": 45585738,
       "sha256": "19197c42882df54f5afd657746d432c8a353ab44a40791a61e7a18dba9f03193",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/ru",
-      "entries": 390248
+      "entries": 390248,
+      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-ru-v1.zip"
     },
     {
       "id": "wiktionary_sk",
       "name": "斯洛伐克语词典",
       "lang": "sk",
       "folder": "wk_sk",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sk-v1.zip",
       "size": 308365,
       "sha256": "5fa2885884997729231b411ea4696e8fca918c08bed1f40a78e719735ae40784",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Slovak-English",
-      "entries": 5572
+      "entries": 5572,
+      "files": [
+        {
+          "name": "dict-sk.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sk-v1.zip__dict-sk.dict.dz__845f5ea58f43",
+          "size": 66110,
+          "sha256": "845f5ea58f43344a820abcb8836f0a70be6c39038fc3f50fc78ceb113ef61406"
+        },
+        {
+          "name": "dict-sk.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sk-v1.zip__dict-sk.idx__b2c2aaac09f5",
+          "size": 95576,
+          "sha256": "b2c2aaac09f5039221387eaa92233959e0eed1e011071b09d8f4b48a27212838"
+        },
+        {
+          "name": "dict-sk.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sk-v1.zip__dict-sk.ifo__a69c6d6af0fd",
+          "size": 423,
+          "sha256": "a69c6d6af0fd0fdd82bb685c4cd49f4014310c46dd717c8fe140bb13fef03a6f"
+        },
+        {
+          "name": "dict-sk.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sk-v1.zip__dict-sk.syn__74b7c640ed47",
+          "size": 813157,
+          "sha256": "74b7c640ed470bcf953635a7b39520ff33cc801ad4946b067f2f8543ddcdc5e8"
+        }
+      ]
     },
     {
       "id": "wiktionary_sl",
       "name": "斯洛文尼亚语词典",
       "lang": "sl",
       "folder": "wk_sl",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sl-v1.zip",
       "size": 217292,
       "sha256": "1972abda242dfd79706d9416566dfd3b611c02167b80e9c53ca2e5ea062923bb",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Slovene-English",
-      "entries": 4043
+      "entries": 4043,
+      "files": [
+        {
+          "name": "dict-sl.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sl-v1.zip__dict-sl.dict.dz__e64f29c540bd",
+          "size": 53249,
+          "sha256": "e64f29c540bd5ebaae01f9a24a1d812b50d24e4960ebe387565c1fc8ca6241ca"
+        },
+        {
+          "name": "dict-sl.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sl-v1.zip__dict-sl.idx__ca378024b889",
+          "size": 64617,
+          "sha256": "ca378024b88977aba7f1fee00f82ee5264c81b45fe718694449e58f62c0f73f2"
+        },
+        {
+          "name": "dict-sl.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sl-v1.zip__dict-sl.ifo__782feeea29cf",
+          "size": 426,
+          "sha256": "782feeea29cfbaeee59bf33a8b92ef4df4ea7d8e4e3f669a0e87dbaf36814f9f"
+        },
+        {
+          "name": "dict-sl.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sl-v1.zip__dict-sl.syn__cb1a08529f8c",
+          "size": 581780,
+          "sha256": "cb1a08529f8c2a9e3139c6bf009ff66c11cc0d99dc880c84f28efaa057dd9ee5"
+        }
+      ]
     },
     {
       "id": "wiktionary_sv",
       "name": "瑞典语词典",
       "lang": "sv",
       "folder": "wk_sv",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sv-v1.zip",
       "size": 6325079,
       "sha256": "55e246819b0fa31f84bd15259fd8498711e5c5266c0bb6664bbb17712e8f719f",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/sv",
-      "entries": 90794
+      "entries": 90794,
+      "files": [
+        {
+          "name": "dict-sv.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sv-v1.zip__dict-sv.dict.dz__b656cf4c9bd8",
+          "size": 4195585,
+          "sha256": "b656cf4c9bd8191705648826670020b22d3bcc33930b824c96535eec19d6ac73"
+        },
+        {
+          "name": "dict-sv.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sv-v1.zip__dict-sv.idx__c0e691004cf9",
+          "size": 1706135,
+          "sha256": "c0e691004cf9f3eea39356af85f95b45cd4320759f448edb761383e55aacb9f6"
+        },
+        {
+          "name": "dict-sv.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sv-v1.zip__dict-sv.ifo__cfdfddf5bc4d",
+          "size": 389,
+          "sha256": "cfdfddf5bc4d77bb083e206c0c6a284aeb7d88857e3b029bb48139bbdac7c5fa"
+        },
+        {
+          "name": "dict-sv.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-sv-v1.zip__dict-sv.syn__f137dc400426",
+          "size": 7567977,
+          "sha256": "f137dc4004265c09256536fc20ebb0b3b5fc178f867a59672178c249be4a3870"
+        }
+      ]
     },
     {
       "id": "wiktionary_tr",
       "name": "土耳其语词典",
       "lang": "tr",
       "folder": "wk_tr",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-tr-v1.zip",
       "size": 7821916,
       "sha256": "79d29769b98c75d0c030624bbc540887b085a01cbb97810abb44e36d51b34ebe",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/tr",
-      "entries": 164604
+      "entries": 164604,
+      "files": [
+        {
+          "name": "dict-tr.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-tr-v1.zip__dict-tr.dict.dz__716798b4e664",
+          "size": 3995519,
+          "sha256": "716798b4e6647c360f85a071235b0a175f52c474eb8b971b57b9e0bc8845423a"
+        },
+        {
+          "name": "dict-tr.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-tr-v1.zip__dict-tr.idx__e8b7c5ed9054",
+          "size": 3430607,
+          "sha256": "e8b7c5ed905457b42358e09aa1fa74e1c9f1f2242ed67b5f2fd63ff7270c5ec4"
+        },
+        {
+          "name": "dict-tr.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-tr-v1.zip__dict-tr.ifo__d9a268828cf4",
+          "size": 395,
+          "sha256": "d9a268828cf41efad128175fc7814e3f8bd33ab648ca589e48e8ad99cef727e6"
+        },
+        {
+          "name": "dict-tr.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-tr-v1.zip__dict-tr.syn__32355e33c0c2",
+          "size": 19507333,
+          "sha256": "32355e33c0c205361e43a33d0dbe8d4e5669afa3cd5ef2c19f466003152e1feb"
+        }
+      ]
     },
     {
       "id": "wiktionary_uk",
       "name": "乌克兰语词典",
       "lang": "uk",
       "folder": "wk_uk",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-uk-v1.zip",
       "size": 2674183,
       "sha256": "2538ae5e2c14f1580e748ddff57bed3902a95d2539b46b6f220a15d35556fe0c",
       "license": "CC BY-SA 4.0",
       "source": "reader.dict / Wiktionary",
       "origin": "https://www.reader-dict.com/en/download/uk",
-      "entries": 38929
+      "entries": 38929,
+      "files": [
+        {
+          "name": "dict-uk.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-uk-v1.zip__dict-uk.dict.dz__8580f916c3db",
+          "size": 1649374,
+          "sha256": "8580f916c3db4ad238a26614947600083d96f72e2d229e66acb50f556b968fed"
+        },
+        {
+          "name": "dict-uk.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-uk-v1.zip__dict-uk.idx__7f63aefba996",
+          "size": 1062904,
+          "sha256": "7f63aefba99632fffd44c77cf28d537aa433d317b955b1b3bd7efb4090468a0b"
+        },
+        {
+          "name": "dict-uk.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-uk-v1.zip__dict-uk.ifo__b8b726125763",
+          "size": 392,
+          "sha256": "b8b72612576367c44b9d6396b5df20f5da48332ad6a4c708b940b29a2e370b37"
+        },
+        {
+          "name": "dict-uk.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-uk-v1.zip__dict-uk.syn__499402674a34",
+          "size": 4518984,
+          "sha256": "499402674a3407824ef2952ecd5cc2abcd27fdef1143c0847867be489d928402"
+        }
+      ]
     },
     {
       "id": "wiktionary_vi",
       "name": "越南语词典",
       "lang": "vi",
       "folder": "wk_vi",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-vi-v1.zip",
       "size": 943759,
       "sha256": "0f70b7491945282fa85d452e0412b1545fa388a46cbee0727ffb1bdfbb4f4e8d",
       "license": "CC BY-SA 3.0 / GFDL",
       "source": "Vuizur / Wiktionary",
       "origin": "https://github.com/Vuizur/Wiktionary-Dictionaries - Vietnamese-English",
-      "entries": 30996
+      "entries": 30996,
+      "files": [
+        {
+          "name": "dict-vi.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-vi-v1.zip__dict-vi.dict.dz__ef078824d200",
+          "size": 558383,
+          "sha256": "ef078824d20056b33545094fbb6fdb2c38338b09d2ef70f2aa817d3a9a84e1ac"
+        },
+        {
+          "name": "dict-vi.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-vi-v1.zip__dict-vi.idx__a1d73f062b90",
+          "size": 532146,
+          "sha256": "a1d73f062b9004cbd4206323cd2e16fd885241dab2a22a38d5c7449ffc5f1891"
+        },
+        {
+          "name": "dict-vi.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-vi-v1.zip__dict-vi.ifo__4ce975cee6d3",
+          "size": 420,
+          "sha256": "4ce975cee6d34ac677ea4b2c209468d1016f5475845a19cf74e3514dcdac95ff"
+        },
+        {
+          "name": "dict-vi.syn",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-vi-v1.zip__dict-vi.syn__e730f6261942",
+          "size": 366210,
+          "sha256": "e730f6261942042bb3163288e6121235061b2b455bed1b7b818e2cb11eb94847"
+        }
+      ]
     },
     {
       "id": "xinhua_zh",
       "name": "中文词典（字·词）",
       "lang": "zh",
       "folder": "wk_zh",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zh-v2.zip",
       "size": 23078296,
       "sha256": "12cd5205a29ddc1d67f5e3c632ca1bdcebcda8f9f25a127a4775aff83b7af335",
       "license": "CC BY-SA 4.0（CC-CEDICT 部分）; chinese-xinhua 未声明许可",
       "source": "chinese-xinhua / CC-CEDICT",
       "origin": "https://github.com/pwxcoo/chinese-xinhua ; https://www.mdbg.net/chinese/export/cedict/",
-      "entries": 455811
+      "entries": 455811,
+      "files": [
+        {
+          "name": "dict-zh.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zh-v2.zip__dict-zh.idx__fdc0f0bed79c",
+          "size": 7720227,
+          "sha256": "fdc0f0bed79cde336e21d0672ee00f77bd7cd6200f805ad9fd77ce86b58750aa"
+        },
+        {
+          "name": "dict-zh.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zh-v2.zip__dict-zh.dict.dz__442a9b8589d1",
+          "size": 19032192,
+          "sha256": "442a9b8589d19d4f289b1479bc97309717dfbb3760877aa6f2ec53d5d60e50c8"
+        },
+        {
+          "name": "dict-zh.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zh-v2.zip__dict-zh.ifo__fa8bc29279f6",
+          "size": 390,
+          "sha256": "fa8bc29279f6245a1c46b5f3bc84808bee571ff4c69b1509fa7929dc5e4f879b"
+        }
+      ]
     },
     {
       "id": "zhpoem_zh",
       "name": "中文诗词注释",
       "lang": "zh",
       "folder": "zk_zh",
-      "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zhpoem-v1.zip",
       "size": 66799506,
       "sha256": "a99d9199c82444994fe59e83ead5ede5d185ffe2dd089bc49431639fb7ec5321",
       "license": "MIT（chinese-poetry）; 繁简别名表 OpenCC Apache-2.0",
       "source": "chinese-poetry / chinese-poetry",
       "origin": "https://github.com/chinese-poetry/chinese-poetry",
-      "entries": 1351210
+      "entries": 1351210,
+      "files": [
+        {
+          "name": "dict-zhpoem.idx",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zhpoem-v1.zip__dict-zhpoem.idx__5df3cba06405",
+          "size": 35684965,
+          "sha256": "5df3cba06405236f951038c71792f3963eaae05903bc394ba8d29ebb4870ad78"
+        },
+        {
+          "name": "dict-zhpoem.dict.dz",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zhpoem-v1.zip__dict-zhpoem.dict.dz__94374647fa37",
+          "size": 49498163,
+          "sha256": "94374647fa37d92db4930e22145ae3263ab0da2681d067111eb6c8034c4c75d0"
+        },
+        {
+          "name": "dict-zhpoem.ifo",
+          "url": "https://github.com/Lzengliu/alfada-dist/releases/download/alfada_dict_v1/alfada-dict-zhpoem-v1.zip__dict-zhpoem.ifo__5308de5e0918",
+          "size": 364,
+          "sha256": "5308de5e09184ebd1b6a7549c605143d5eb6a01a98b749f552cbfc54e11927a9"
+        }
+      ]
     }
   ]
 }
