@@ -1,6 +1,6 @@
 v1.9
 https://github.com/Lzengliu/alfada-dist/releases/download/alfada_ota_v1.9/alfada_ota_v1.9.bin
-b47088307fd04aa74dfd886e9079ac89b3f10da49e652fb817d31c801d6d03db
+e7c0b07d01f2f9d37bc8fc41adbf752877886c8d7f77c073fa14d5cea4dafa6d
 6714096
 修复：下载词典时提示校验不通过
 下载通道以前只看返回码，不看内容是否收全。连接中途断掉也当成成功，于是报"校验不通过"——其实只是没传完。现在没传完就是失败，并支持断点续传，页面单独提示"下载未完成，请重试"。
